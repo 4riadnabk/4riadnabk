@@ -11,6 +11,4 @@ AI adoption isn't only about companies rolling out tools. It's about people lear
 - 🎸 Music tech: guitar gear, custom firmware, production
 - 🛠️ Turning "what if…?" into something that actually works
 
-**Currently building:** [Bebux](https://github.com/4riadnabk/bebux), custom firmware for my M-VAVE FM-1
-
 📍 Buenos Aires · 🌐 [LinkedIn](https://linkedin.com/in/ariadna-bondarchuk)
